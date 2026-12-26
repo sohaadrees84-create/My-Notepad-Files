@@ -1,0 +1,7 @@
+My Subjects - First Semester
+1. Programming Fundamentals (CSC-102L)
+2. Introduction to Information and Communication Technologies (ICT)
+3. Discrete Mathematics (CSC-101)
+4. Calculus and Analytical Geometry
+5. Applied Physics (PHY-111)
+6. Tarjuma-tul-Quran

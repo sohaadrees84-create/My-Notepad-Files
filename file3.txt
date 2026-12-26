@@ -1,0 +1,5 @@
+About GitHub
+GitHub is a website where we can store and share our code and files online.
+It keeps a backup of our work, so files are safe even if the computer is damaged.
+It also helps in teamwork, because many students can work on the same project.
+In this lab, I created a GitHub account and uploaded my Notepad files to a public repository using Git Bash.
